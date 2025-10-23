@@ -1,0 +1,199 @@
+header {
+    background-color: #842A3B;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 45px;
+}
+
+header h1 {
+    margin: 0;
+    font-family: "Georgia", serif;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin: 15px;
+    font-size: larger;
+    font-family: "Georgia", serif;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    position: relative;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+body {
+    margin: 0;
+    font-family: "Georgia", serif;
+    background-color: #FCE9D8;
+}
+
+.profil-section {
+    display: flex;
+    width: 100%;
+    border-collapse: collapse;
+    border-spacing: 0;
+    margin: 0;
+    padding: 0;
+}
+
+.photo {
+    width: 100%;
+    display: block;
+}
+
+.description {
+    background-color: #FCE9D8;
+    padding: 60px;
+    vertical-align: middle;
+}
+
+.description h2 {
+    font-family: "Georgia", serif;
+    color: #842A3B;
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.description p {
+    color: black; 
+    font-size: 25px;
+    line-height: 1.5;
+    margin-bottom: 30px;
+
+}
+
+.button {
+    background-color: #842A3B;
+    color: white;
+    font-weight: bold;
+    padding: 15px 30px;
+    border-radius: 3px;
+    text-decoration: none; 
+}
+
+.button:hover {
+    background-color: #B9375D;
+}
+
+
+.about-section {
+    display: flex;
+    width: 100%;
+    border-collapse: collapse;
+    border-spacing: 0;
+    margin: 0;
+    padding: 0;
+}
+
+.my-photo {
+    width: 100%;
+    display: block;
+}
+
+.photo2 {
+    width: 40%;
+    background-color: #FCE9D8;
+    padding: 60px;
+    vertical-align: middle;
+}
+
+.description2 {
+    background-color: #FCE9D8;
+    padding: 60px;
+    vertical-align: middle;
+    font-size: 17px;
+    line-height: 1.5;
+    margin-bottom: 30px;
+}
+
+.description2 h2 {
+    font-family: "Georgia", serif;
+    color: #842A3B;
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.experience p {
+    color: black;
+    padding: 30px;
+    vertical-align: middle;
+    font-size: 17px;
+    line-height: 1.5;
+    margin-top: 10px;
+    margin-bottom: 35px;
+}
+
+.experience h2 {
+    font-family: "Georgia", serif;
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 20px;
+    color: #842A3B;
+}
+
+.experience h3 {
+    font-family: "Georgia", serif;
+    text-align: center;
+    margin-bottom: 20px;
+    color: #842A3B;
+}
+
+.gallery-intern img {
+    width: 200px;
+    height: 250px;
+    margin-bottom: 15px;
+    object-fit: cover;
+}
+
+.gallery-model img {
+    width: 200px;
+    height: 250px;
+    margin-bottom: 15px;
+    object-fit: cover;
+}
+
+.contact {
+  width: 80%;
+  margin: 50px auto;
+  padding: 30px 40px;
+  border-radius: 10px;
+  font-family: "Georgia", serif;
+}
+
+.contact h2 {
+  text-align: center;
+  color: #842A3B;
+  margin-bottom: 25px;
+  font-size: 40px;
+}  
+
+.icon {
+  width: 30px;
+  padding-left: 20px;
+}
+
+footer {
+    background-color: #842A3B;
+    color: white;
+    display: flex;
+    padding: 10px 0;
+    font-size: small;
+    justify-content: center;
+}
